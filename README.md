@@ -1,0 +1,1 @@
+# wiztric-solar
